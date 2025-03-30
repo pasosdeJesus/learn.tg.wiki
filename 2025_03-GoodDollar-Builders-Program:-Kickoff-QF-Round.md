@@ -39,13 +39,12 @@ To attract users, we included:
 
 ## Funding Allocation
 
-| Milestone | Funding in USD |
-|---|---|
-| 1 | 3000 |
-| 2 | 1000 |
-| 3 | 1000 |
-| 4 | 1000 |
-| 5 | 1500 |
+* Milestone 1. 3600
+* Milestone 2. 1200
+* Milestone 3. 1200
+* Milestone 4. 1200
+* Milestone 5. 1700
+
 
 ## Ecosystem Contribution
 
