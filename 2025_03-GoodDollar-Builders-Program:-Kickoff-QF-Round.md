@@ -2,7 +2,7 @@ Learning platforms with simple games and the possibility to receive scolarships 
 
 **Project Description:**
 
-We propose to improve https://learn.tg by (1) integrating GoodDollar face verification, (2) Adding KYC (know your customer), (3) token rewardd and referral system, (4) Adding a lesson about GoodDollar, token rewards and referral system, (6) Scolarship for people of Sierra Leone and marketing campaing
+We propose to improve https://learn.tg by (1) integrating GoodDollar face verification, (2) Adding KYC (know your customer), (3) token reward and referral system, (4) Adding a lesson about GoodDollar, token rewards and the referral system, (6) Scolarship for people of Sierra Leone and marketing campaign
 
 **Technical Implementation**
 
