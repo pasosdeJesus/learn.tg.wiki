@@ -1,44 +1,42 @@
-Learning platforms with simple games and the possibility to receive scolarships paid in crypto.
+LLearning platform with simple games and the ability to receive scholarships paid in cryptocurrency.
 
-**Project Description:**
+**Project Description**
 
-We propose to improve https://learn.tg by (1) integrating GoodDollar face verification, (2) Adding KYC (know your customer), (3) token reward and referral system, (4) Adding a lesson about GoodDollar, token rewards and the referral system, (6) Scolarship for people of Sierra Leone and marketing campaign
+We propose to enhance https://learn.tg through (1) GoodDollar facial verification, (2) a KYC (know your customer) system, (3) a token and referral reward system, (4) a lesson on GoodDollar, token rewards, and the referral system, (6) scholarships for the Sierra Leonean population, and a marketing campaign.
 
 **Technical Implementation**
 
-1. Open-sourcing the existing code with Ruby on Rails backend, Vue frontend and own management of Wallet
-2. Re-writing the application as an open source webapp in next.js or expo with react, wagmi and rainbowkit.
-3. Integrating GoodDollar face verification
-4. KYC storing in database in backend
-5. Implementing token rewards and referral system of https://engagement-rewards.vercel.app/
-7. Lesson about GoodDollar, conversion to stablecoin and the rewards and referral system
-8. Additional scolarship for people of Sierra Leone
-9. Marketing campaign with focus in Sierra Leone
+1. Open source the existing code with the backend in Ruby on Rails, the frontend in Vue, and self-managed wallet management.
+2. Rewrite the application as an open-source web application in next.js or expo with React, wagmi, and rainbowkit.
+3. Integrate GoodDollar facial verification
+4. Store KYC data in the backend database
+5. Implement the token and referral reward system from https://engagement-rewards.vercel.app/
+7. Lesson on GoodDollar, stablecoin conversion, and the referral reward system
+8. Additional scholarships for the Sierra Leonean population
+9. Sierra Leone-focused marketing campaign
 
-**Team Capability**
+**Team Capacity**
 
-* We have ample experience developing software as can be seen at https://github.com/vtamara
-* We were one the TON Award 2022 Recipients, for porting tools of the TON blockchain to adJ 
-https://t.me/tondev_eng/26429 
-* We received funding of the "Avalanche Community Grants Quadratic Funding Round One" to improve the security of the Avalanche network by auditing, porting and testing its fundamental tools on OpenBSD/adJ. https://explorer.gitcoin.co/#/round/43114/4/28
+* We have extensive experience in software development, as can be seen at https://github.com/vtamara
+* We were one of the 2022 TON Prize winners for migrating TON blockchain tools to adJ https://t.me/tondev_eng/26429
+* We received funding from the "Avalanche Community Grants" Quadratic Funding Round 1 to enhance the security of the Avalanche network by auditing, migrating, and testing Its core tools in OpenBSD/adJ. https://explorer.gitcoin.co/#/round/43114/4/28
 
-** Roadmap & Milestones**
+** Roadmap and Milestones **
 
 | Milestone | Description | Time |
 |---|---|---|
-| 1 | Re-write the application as an open source webapp in next.js or expo with react, wagmi and rainbowkit | 2 months |
-| 2 | Integrating GoodDollar face verification | 20 days |
-| 3 | Implement token (GoodDollars) rewards and the referral system of https://engagement-rewards.vercel.app/ | 20 days |
-| 4 | Create a lesson about GoodDollar, swapping to stable crypto, token rewards and referral system | 20 days |
-| 5 | Implement additional scolarship and marketing campaing focused in that country | 2 months |
-
+| 1 | Rewrite the application as an open-source web app in next.js or expo with React, Wagmi, and RainbowKit | 2 months |
+| 2 | Integrate GoodDollar facial verification | 20 days |
+| 3 | Implement token rewards (GoodDollars) and the referral system from https://engagement-rewards.vercel.app/ | 20 days |
+| 4 | Create a lesson about GoodDollar, stablecoin exchange, token rewards, and the referral system | 20 days |
+| 5 | Implement additional scholarships and a marketing campaign focused on that country | 2 months |
 
 **User Adoption Strategy**
 
-To attract users we included:
-* Rewards and referral system 
-* Additional scolarship for people of Sierra Leone
-* A marketing campaign
+To attract users, we included:
+* A rewards and referral system
+* Additional scholarships for the Sierra Leonean population
+* A marketing campaign focused on Sierra Leone
 
 **Funding Allocation**
 
@@ -52,8 +50,7 @@ To attract users we included:
 
 **Ecosystem Contribution**
 
-We don't know of a learning platform with a coure about (1) GoodDollar, (2) conversion to Stable Coin and (3) with rewards, referral system
- and scolarships for people of Sierra Leone.
+We are not aware of any learning platform with a course on (1) GoodDollar, (2) conversion to stablecoins, and (3) with rewards, a referral system, and scholarships for the Sierra Leonean population.
 
 **Ethical Compliance**
 Yes
