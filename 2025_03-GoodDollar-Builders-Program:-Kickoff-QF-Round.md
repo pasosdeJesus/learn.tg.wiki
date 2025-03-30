@@ -1,4 +1,4 @@
-LLearning platform with simple games and the ability to receive scholarships paid in cryptocurrency.
+Learning platform with simple games and the ability to receive scholarships paid in cryptocurrency.
 
 **Project Description**
 
