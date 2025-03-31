@@ -45,6 +45,7 @@ To attract users, we included:
 * Milestone 4. 1200
 * Milestone 5. 1700
 
+In case we receive less we will advance as much as we can in each milestone with priority to milestone 1.
 
 ## Ecosystem Contribution
 
