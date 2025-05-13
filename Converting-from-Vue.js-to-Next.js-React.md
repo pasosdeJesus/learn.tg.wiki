@@ -1,0 +1,29 @@
+We started in the branch react
+
+We used dynamic routing, there are 3 views that must be converted:
+
+* Main page
+* Introduction to a course (e.g es/una-relacion-con-Jesus)
+* Content of a guide (e.g es/una-relacion-con-Jesus/guia1)
+
+We started with conten of a guide
+
+`app/[lang]/[pathPrefix]/[pathSuffix]/page.tsx`
+
+* we started with the example of https://nextjs.org/docs/app/building-your-application/routing/dynamic-routes
+* In order to use `useState` we had to declare it as a client component with 'use client' at the beginning
+* To follow rules of hook component we had to put `const { lang, pathPrefix, pathSuffix} = await params` after
+  `useState` and `useEffect`.
+
+No syntax errors but at runtime:
+```
+main-app.js?v=1747151215594:160 <Course> is an async Client Component. Only Server Components can be async at the moment. This error is often caused by accidentally adding `'use client'` to a module that was originally written for the server.
+main-app.js?v=1747151215594:160 A component was suspended by an uncached promise. Creating promises inside a Client Component or hook is not yet supported, except via a Suspense-compatible library or framework.
+﻿```
+
+So dynamic routing requires a server component while useState requires a client component.
+
+Searching we found as possible solution using 
+
+
+
