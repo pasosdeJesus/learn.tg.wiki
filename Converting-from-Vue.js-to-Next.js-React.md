@@ -61,4 +61,9 @@ export default function Page({ params }: PageProps) {
   )                                                                                                                                                             
 }         
 ```
-```
+
+
+
+Convert in return:
+
+* `<template v-if="cond">...</template>` to `{ cond && ... }`
