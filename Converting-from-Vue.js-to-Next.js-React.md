@@ -69,3 +69,5 @@ Convert in return:
 * `<template v-if="cond">...</template>` to `{ cond && ... }`
 * `<tag v-bin:attr="state_var">` to `<tag attr={state-var}>`
 * `<tag class="classes">` to `<tag className="classes">`
+* `<div v-html="rawHtml">` to `<div dangerouslySetInnerHTML={{ htmlSummary }}`
+* `<button  @click='func'>` to `<button onClick={func}>`
