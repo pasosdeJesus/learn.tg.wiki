@@ -62,12 +62,16 @@ export default function Page({ params }: PageProps) {
 }         
 ```
 
+* Move the style to the stylesheet
+* The script must be inside the functional component
+* In the body of the function:
+  * Put together at the beginning of the function all the state initialization
+  * Replace `const stateVar = ref(ini)` with `const [stateVar, setStateVar] = useState(ini)`
+  * Replace `stateVar.value = newVal` with `setStateVar(newVal)`
 
-
-Convert in return:
-
-* `<template v-if="cond">...</template>` to `{ cond && ... }`
-* `<tag v-bin:attr="state_var">` to `<tag attr={state-var}>`
-* `<tag class="classes">` to `<tag className="classes">`
-* `<div v-html="rawHtml">` to `<div dangerouslySetInnerHTML={{ htmlSummary }}`
-* `<button  @click='func'>` to `<button onClick={func}>`
+* Transform the template putting as `return` of the functional component and replacing:
+  * `<template v-if="cond">...</template>` to `{ cond && ... }`
+  * `<tag v-bin:attr="state_var">` to `<tag attr={state-var}>`
+  * `<tag class="classes">` to `<tag className="classes">`
+  * `<div v-html="rawHtml">` to `<div dangerouslySetInnerHTML={{ htmlSummary }}`
+  * `<button  @click='func'>` to `<button onClick={func}>`
