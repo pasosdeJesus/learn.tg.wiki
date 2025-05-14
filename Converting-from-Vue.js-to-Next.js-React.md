@@ -65,9 +65,10 @@ export default function Page({ params }: PageProps) {
 * Move the style to the stylesheet
 * The script must be inside the functional component
 * In the body of the function:
-  * Put together at the beginning of the function all the state initialization
+  * Put together at the beginning of the function all the state initialization as well as useEffect(s)
   * Replace `const stateVar = ref(ini)` with `const [stateVar, setStateVar] = useState(ini)`
   * Replace `stateVar.value = newVal` with `setStateVar(newVal)`
+  * In Vue once you change a state variable immediatly you can use it and it will have the new value, in React is not like that, change `setStateVar(expr); other_function(stateVar)`  for `let newVal=expr; setStateVar(expr); other_function(expr)`
 
 * Transform the template putting as `return` of the functional component and replacing:
   * `<template v-if="cond">...</template>` to `{ cond && ... }`
