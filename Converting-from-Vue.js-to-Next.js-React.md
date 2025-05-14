@@ -67,3 +67,4 @@ export default function Page({ params }: PageProps) {
 Convert in return:
 
 * `<template v-if="cond">...</template>` to `{ cond && ... }`
+* `<tag v-bin:attr="state_var">` to `<tag attr={state-var}>`
