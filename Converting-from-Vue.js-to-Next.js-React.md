@@ -24,10 +24,7 @@ main-app.js?v=1747151215594:160 A component was suspended by an uncached promise
 
 So dynamic routing requires a server component while useState requires a client component.
 
-Searching we found as possible solution using 
-
-
-We changed the way to manage parameters as the following example that worked shows:
+We found as possible solution using parameters, as the following example that worked shows:
 ```tsx
 "use client"                                                                                                                                                    
                                                                                                                                                                 
