@@ -50,3 +50,4 @@ We implemented this in the branch `authbd`
 
 In the client we couldn't have the signature easily (that we wanted as token), but it is easy to use the CSRF Token chosen by next server side, and that is the one we used.
  
+To work with the Database we used kysely based on our previous [evaluation](https://github.com/pasosdeJesus/stable-sl/wiki/Looking-for-an-ORM-that-works-good-with-typescript-and-that-runs-on-adJ-OpenBSD-7.7).
